@@ -1,0 +1,14 @@
+app = "cowmusic"
+
+[build]
+  dockerfile = "Dockerfile"
+  dockerignore = ".dockerignore"
+
+[env]
+  DATABASE_PATH = "/data/cowmusic.db"
+  LOG_LEVEL = "INFO"
+  PYTHONUNBUFFERED = "1"
+
+[mounts]
+  source = "cowmusic_data"
+  destination = "/data"

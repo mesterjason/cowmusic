@@ -1,0 +1,500 @@
+
+2026-06-01 12:14:10 | INFO     | CowMusic | logger.py:66 | Starting CowMusic bot setup...
+2026-06-01 12:14:10 | INFO     | CowMusic | logger.py:66 | Database initialized successfully
+2026-06-01 12:14:10 | ERROR    | CowMusic | logger.py:72 | Failed to initialize Spotify: cannot import name 'ClientCredentials' from 'spotipy.oauth2' (C:\Users\SETUP GAME\AppData\Local\Programs\Python\Python311\Lib\site-packages\spotipy\oauth2.py)
+2026-06-01 12:14:10 | INFO     | CowMusic | logger.py:66 | Music cog loaded
+2026-06-01 12:14:10 | INFO     | CowMusic | logger.py:66 | Loaded extension: bot.cogs.music
+2026-06-01 12:14:10 | INFO     | CowMusic | logger.py:66 | Announce cog loaded
+2026-06-01 12:14:10 | INFO     | CowMusic | logger.py:66 | Loaded extension: bot.cogs.announce
+2026-06-01 12:14:10 | ERROR    | CowMusic | logger.py:72 | Failed to load extension bot.cogs.info: Extension 'bot.cogs.info' raised an error: TypeError: button() got an unexpected keyword argument 'url'
+2026-06-01 12:14:10 | INFO     | CowMusic | logger.py:66 | Synced 2 slash commands
+2026-06-01 12:14:10 | INFO     | CowMusic | logger.py:66 | CowMusic bot setup complete
+2026-06-01 12:14:13 | INFO     | CowMusic | logger.py:66 | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:14:13 | INFO     | CowMusic | logger.py:66 | Connected to 1 guilds
+2026-06-01 12:14:13 | INFO     | CowMusic | logger.py:66 | Bot version: 1.0.0
+2026-06-01 12:14:47 | INFO     | CowMusic | logger.py:66 | Shutting down CowMusic bot...
+2026-06-01 12:14:47 | INFO     | CowMusic | logger.py:66 | Database connection closed
+2026-06-01 12:14:47 | INFO     | CowMusic | logger.py:66 | CowMusic bot shutdown complete
+2026-06-01 12:15:03 | INFO     | CowMusic | logger.py:66 | Starting CowMusic bot setup...
+2026-06-01 12:15:03 | INFO     | CowMusic | logger.py:66 | Database initialized successfully
+2026-06-01 12:15:03 | INFO     | CowMusic | logger.py:66 | Spotify integration initialized successfully
+2026-06-01 12:15:03 | INFO     | CowMusic | logger.py:66 | Music cog loaded
+2026-06-01 12:15:03 | INFO     | CowMusic | logger.py:66 | Loaded extension: bot.cogs.music
+2026-06-01 12:15:03 | INFO     | CowMusic | logger.py:66 | Announce cog loaded
+2026-06-01 12:15:03 | INFO     | CowMusic | logger.py:66 | Loaded extension: bot.cogs.announce
+2026-06-01 12:15:03 | INFO     | CowMusic | logger.py:66 | Info cog loaded
+2026-06-01 12:15:03 | INFO     | CowMusic | logger.py:66 | Loaded extension: bot.cogs.info
+2026-06-01 12:15:03 | INFO     | CowMusic | logger.py:66 | Shutting down CowMusic bot...
+2026-06-01 12:15:03 | INFO     | CowMusic | logger.py:66 | Database connection closed
+2026-06-01 12:15:03 | INFO     | CowMusic | logger.py:66 | CowMusic bot shutdown complete
+2026-06-01 12:15:17 | INFO     | CowMusic | logger.py:66 | Starting CowMusic bot setup...
+2026-06-01 12:15:17 | INFO     | CowMusic | logger.py:66 | Database initialized successfully
+2026-06-01 12:15:17 | INFO     | CowMusic | logger.py:66 | Spotify integration initialized successfully
+2026-06-01 12:15:17 | INFO     | CowMusic | logger.py:66 | Music cog loaded
+2026-06-01 12:15:17 | INFO     | CowMusic | logger.py:66 | Loaded extension: bot.cogs.music
+2026-06-01 12:15:17 | INFO     | CowMusic | logger.py:66 | Announce cog loaded
+2026-06-01 12:15:17 | INFO     | CowMusic | logger.py:66 | Loaded extension: bot.cogs.announce
+2026-06-01 12:15:17 | INFO     | CowMusic | logger.py:66 | Info cog loaded
+2026-06-01 12:15:17 | INFO     | CowMusic | logger.py:66 | Loaded extension: bot.cogs.info
+2026-06-01 12:15:17 | INFO     | CowMusic | logger.py:66 | Synced 5 slash commands
+2026-06-01 12:15:17 | INFO     | CowMusic | logger.py:66 | CowMusic bot setup complete
+2026-06-01 12:15:20 | INFO     | CowMusic | logger.py:66 | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:15:20 | INFO     | CowMusic | logger.py:66 | Connected to 1 guilds
+2026-06-01 12:15:20 | INFO     | CowMusic | logger.py:66 | Bot version: 1.0.0
+2026-06-01 12:17:01 | INFO     | CowMusic | logger.py:66 | Playback stopped
+2026-06-01 12:17:01 | INFO     | CowMusic | logger.py:66 | Disconnected from voice
+2026-06-01 12:17:12 | INFO     | CowMusic | logger.py:66 | Shutting down CowMusic bot...
+2026-06-01 12:17:12 | INFO     | CowMusic | logger.py:66 | Database connection closed
+2026-06-01 12:17:14 | INFO     | CowMusic | logger.py:66 | CowMusic bot shutdown complete
+2026-06-01 12:20:38 | INFO     | CowMusic | logger.py:66 | Starting CowMusic bot setup...
+2026-06-01 12:20:38 | INFO     | CowMusic | logger.py:66 | Database initialized successfully
+2026-06-01 12:20:38 | INFO     | CowMusic | logger.py:66 | Spotify integration initialized successfully
+2026-06-01 12:20:38 | INFO     | CowMusic | logger.py:66 | Music cog loaded
+2026-06-01 12:20:38 | INFO     | CowMusic | logger.py:66 | Loaded extension: bot.cogs.music
+2026-06-01 12:20:38 | INFO     | CowMusic | logger.py:66 | Announce cog loaded
+2026-06-01 12:20:38 | INFO     | CowMusic | logger.py:66 | Loaded extension: bot.cogs.announce
+2026-06-01 12:20:38 | INFO     | CowMusic | logger.py:66 | Info cog loaded
+2026-06-01 12:20:38 | INFO     | CowMusic | logger.py:66 | Loaded extension: bot.cogs.info
+2026-06-01 12:20:38 | INFO     | CowMusic | logger.py:66 | Synced 5 slash commands
+2026-06-01 12:20:38 | INFO     | CowMusic | logger.py:66 | CowMusic bot setup complete
+2026-06-01 12:20:41 | INFO     | CowMusic | logger.py:66 | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:20:41 | INFO     | CowMusic | logger.py:66 | Connected to 1 guilds
+2026-06-01 12:20:41 | INFO     | CowMusic | logger.py:66 | Bot version: 1.0.0
+2026-06-01 12:20:59 | ERROR    | CowMusic | logger.py:72 | Music command error: Shard ID None WebSocket closed with 4006
+2026-06-01 12:20:59 | INFO     | CowMusic | logger.py:66 | Voice disconnected unexpectedly, cleaning up
+2026-06-01 12:20:59 | INFO     | CowMusic | logger.py:66 | Playback stopped
+2026-06-01 12:20:59 | INFO     | CowMusic | logger.py:66 | Disconnected from voice
+2026-06-01 12:21:04 | INFO     | CowMusic | logger.py:66 | Shutting down CowMusic bot...
+2026-06-01 12:21:04 | INFO     | CowMusic | logger.py:66 | Database connection closed
+2026-06-01 12:21:04 | INFO     | CowMusic | logger.py:66 | CowMusic bot shutdown complete
+2026-06-01 12:24:32 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:25:20 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:25:20 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:25:20 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:25:20 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:25:20 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:25:20 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:25:20 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:25:20 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:25:20 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:25:20 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 12:25:21 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:25:21 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:25:23 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:25:23 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:25:23 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:25:45 | INFO     | CowMusic | Removed from guild: Cowboys 4 Life (ID: 721757505650425876)
+2026-06-01 12:25:59 | INFO     | CowMusic | Joined guild: Cowboys 4 Life (ID: 721757505650425876)
+2026-06-01 12:26:41 | ERROR    | CowMusic | Play command error: Shard ID None WebSocket closed with 4006 | {'exc_info': True}
+2026-06-01 12:26:57 | INFO     | CowMusic | Shutting down CowMusic bot...
+2026-06-01 12:26:57 | INFO     | CowMusic | CowMusic bot shutdown complete
+2026-06-01 12:27:49 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:27:49 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:27:49 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:27:49 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:27:49 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:27:49 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:27:49 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:27:49 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:27:49 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:27:49 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 12:27:49 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:27:49 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:27:52 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:27:52 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:27:52 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:28:05 | ERROR    | CowMusic | Play command error: Shard ID None WebSocket closed with 4006 | {'exc_info': True}
+2026-06-01 12:28:20 | INFO     | CowMusic | Shutting down CowMusic bot...
+2026-06-01 12:28:20 | INFO     | CowMusic | CowMusic bot shutdown complete
+2026-06-01 12:32:06 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:32:06 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:32:06 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:32:06 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:32:06 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:32:06 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:32:06 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:32:06 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:32:06 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:32:06 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 12:32:07 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:32:07 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:32:09 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:32:09 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:32:09 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:32:22 | ERROR    | CowMusic | Play command error: Shard ID None WebSocket closed with 4006 | {'exc_info': True}
+2026-06-01 12:32:32 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 12:32:38 | INFO     | CowMusic | Bot closed
+2026-06-01 12:35:06 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:35:06 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:35:06 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:35:06 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:35:06 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:35:06 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:35:06 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:35:06 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:35:06 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:35:06 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 12:35:07 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:35:07 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:35:09 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:35:09 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:35:09 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:35:22 | ERROR    | CowMusic | Play command error: davey library needed in order to use voice | {'exc_info': True}
+2026-06-01 12:35:29 | ERROR    | CowMusic | Play command error: davey library needed in order to use voice | {'exc_info': True}
+2026-06-01 12:35:47 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 12:35:47 | INFO     | CowMusic | Bot closed
+2026-06-01 12:36:30 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:36:30 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:36:30 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:36:30 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:36:30 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:36:30 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:36:30 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:36:30 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:36:30 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:36:30 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 12:36:30 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:36:30 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:36:33 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:36:33 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:36:33 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:36:48 | ERROR    | CowMusic | YouTube download error: [0;31mERROR:[0m [generic] Unable to download webpage: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>) | {'url': 'https://rr3---sn-p5h-4x1l.googlevideo.com/videoplayback?expire=1780335408&ei=0G4dar2XIYDlxN8P5PHimAU&ip=196.65.183.40&id=o-ACir3Hs75Npoo9qSWpeYa7FXZqkrZ_8nevHvuRYQhk34&itag=251&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=1128&met=1780313808%2C&mh=M9&mm=31%2C29&mn=sn-p5h-4x1l%2Csn-p5h-gc5y&ms=au%2Crdu&mv=m&mvi=3&pl=23&rms=au%2Cau&gcr=ma&initcwndbps=883750&bui=AbKmrwoQO34PcqRYUUfx9fIRyVISdoV35wWmsElXEBOmlTaC_3K_jnSgi8Q9BbRgxXSAp6ze0CgyugRg&spc=96Xrv30NMU7VBlMx9HbGkaPNZYOexlPXRsjxe1JwnR-l55H6ThGvuRz9SQ-KpAyL&vprv=1&svpuc=1&mime=audio%2Fwebm&rqh=1&gir=yes&clen=3892350&dur=236.361&lmt=1778835893874423&mt=1780313377&fvip=4&keepalive=yes&fexp=51565115%2C51565682&c=ANDROID&txp=6308224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AHEqNM4wRAIgJMyPRNn-QWl56Hl4t4jFwPCllzOfG3fPHPAO_oN_2KgCIBc3CG0admgwQmvkyoe_33iQbuAtPdkYEaKM09wHEkWB&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhALvtWOUhvLsGf99L71QcNXJHxWmT0PirufVIEiTtHbSwAiBCPDFI8HZnkCwCgSbHJAjYUgrX1STOrdDI3v2YJ84h4A%3D%3D'}
+2026-06-01 12:36:48 | WARNING  | CowMusic | Age restricted video detected, trying with different options | {'url': 'https://rr3---sn-p5h-4x1l.googlevideo.com/videoplayback?expire=1780335408&ei=0G4dar2XIYDlxN8P5PHimAU&ip=196.65.183.40&id=o-ACir3Hs75Npoo9qSWpeYa7FXZqkrZ_8nevHvuRYQhk34&itag=251&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=1128&met=1780313808%2C&mh=M9&mm=31%2C29&mn=sn-p5h-4x1l%2Csn-p5h-gc5y&ms=au%2Crdu&mv=m&mvi=3&pl=23&rms=au%2Cau&gcr=ma&initcwndbps=883750&bui=AbKmrwoQO34PcqRYUUfx9fIRyVISdoV35wWmsElXEBOmlTaC_3K_jnSgi8Q9BbRgxXSAp6ze0CgyugRg&spc=96Xrv30NMU7VBlMx9HbGkaPNZYOexlPXRsjxe1JwnR-l55H6ThGvuRz9SQ-KpAyL&vprv=1&svpuc=1&mime=audio%2Fwebm&rqh=1&gir=yes&clen=3892350&dur=236.361&lmt=1778835893874423&mt=1780313377&fvip=4&keepalive=yes&fexp=51565115%2C51565682&c=ANDROID&txp=6308224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AHEqNM4wRAIgJMyPRNn-QWl56Hl4t4jFwPCllzOfG3fPHPAO_oN_2KgCIBc3CG0admgwQmvkyoe_33iQbuAtPdkYEaKM09wHEkWB&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhALvtWOUhvLsGf99L71QcNXJHxWmT0PirufVIEiTtHbSwAiBCPDFI8HZnkCwCgSbHJAjYUgrX1STOrdDI3v2YJ84h4A%3D%3D'}
+2026-06-01 12:36:48 | ERROR    | CowMusic | Age-restricted extract failed: [0;31mERROR:[0m [generic] Unable to download webpage: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>) | {'url': 'https://rr3---sn-p5h-4x1l.googlevideo.com/videoplayback?expire=1780335408&ei=0G4dar2XIYDlxN8P5PHimAU&ip=196.65.183.40&id=o-ACir3Hs75Npoo9qSWpeYa7FXZqkrZ_8nevHvuRYQhk34&itag=251&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=1128&met=1780313808%2C&mh=M9&mm=31%2C29&mn=sn-p5h-4x1l%2Csn-p5h-gc5y&ms=au%2Crdu&mv=m&mvi=3&pl=23&rms=au%2Cau&gcr=ma&initcwndbps=883750&bui=AbKmrwoQO34PcqRYUUfx9fIRyVISdoV35wWmsElXEBOmlTaC_3K_jnSgi8Q9BbRgxXSAp6ze0CgyugRg&spc=96Xrv30NMU7VBlMx9HbGkaPNZYOexlPXRsjxe1JwnR-l55H6ThGvuRz9SQ-KpAyL&vprv=1&svpuc=1&mime=audio%2Fwebm&rqh=1&gir=yes&clen=3892350&dur=236.361&lmt=1778835893874423&mt=1780313377&fvip=4&keepalive=yes&fexp=51565115%2C51565682&c=ANDROID&txp=6308224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AHEqNM4wRAIgJMyPRNn-QWl56Hl4t4jFwPCllzOfG3fPHPAO_oN_2KgCIBc3CG0admgwQmvkyoe_33iQbuAtPdkYEaKM09wHEkWB&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhALvtWOUhvLsGf99L71QcNXJHxWmT0PirufVIEiTtHbSwAiBCPDFI8HZnkCwCgSbHJAjYUgrX1STOrdDI3v2YJ84h4A%3D%3D'}
+2026-06-01 12:37:18 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 12:37:19 | INFO     | CowMusic | Bot closed
+2026-06-01 12:38:12 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:38:12 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:38:12 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:38:12 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:38:12 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:38:12 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:38:12 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:38:12 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:38:12 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:38:12 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 12:38:12 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:38:12 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:38:15 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:38:15 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:38:15 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:39:32 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 12:39:33 | INFO     | CowMusic | Bot closed
+2026-06-01 12:40:19 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:40:19 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:40:19 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:40:19 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:40:19 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:40:19 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:40:19 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:40:19 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:40:19 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:40:19 | INFO     | CowMusic | Restored 1 persistent views
+2026-06-01 12:40:20 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:40:20 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:40:23 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:40:23 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:40:23 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:43:44 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:43:44 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:43:44 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:43:44 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:43:44 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:43:44 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:43:44 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:43:44 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:43:44 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:43:44 | INFO     | CowMusic | Restored 1 persistent views
+2026-06-01 12:43:45 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:43:45 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:43:47 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:43:47 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:43:47 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:44:04 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 12:44:04 | INFO     | CowMusic | Bot closed
+2026-06-01 12:45:06 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:45:06 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:45:06 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:45:06 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:45:06 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:45:06 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:45:06 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:45:06 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:45:06 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:45:06 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 12:45:06 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:45:06 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:45:09 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:45:09 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:45:09 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:46:26 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 12:46:29 | INFO     | CowMusic | Bot closed
+2026-06-01 12:49:22 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:49:22 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:49:22 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:49:22 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:49:22 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:49:22 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:49:22 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:49:22 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:49:22 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:49:22 | INFO     | CowMusic | Restored 1 persistent views
+2026-06-01 12:49:22 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:49:22 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:49:25 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:49:25 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:49:25 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:49:57 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 12:49:58 | INFO     | CowMusic | Bot closed
+2026-06-01 12:51:49 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:51:49 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:51:49 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:51:49 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:51:49 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:51:49 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:51:49 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:51:49 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:51:49 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:51:49 | INFO     | CowMusic | Restored 1 persistent views
+2026-06-01 12:51:49 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:51:49 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:51:52 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:51:52 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:51:52 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:52:35 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 12:52:36 | ERROR    | CowMusic | Player message update error: no active connection | {'guild': '721757505650425876'}
+2026-06-01 12:52:36 | INFO     | CowMusic | Bot closed
+2026-06-01 12:56:02 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:56:02 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:56:02 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:56:02 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:56:02 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:56:02 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:56:02 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:56:02 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:56:02 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:56:02 | INFO     | CowMusic | Restored 1 persistent views
+2026-06-01 12:56:02 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:56:02 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:56:05 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:56:05 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:56:05 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:56:34 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:56:34 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:56:34 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:56:34 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:56:34 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:56:34 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:56:34 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:56:34 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:56:34 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:56:34 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 12:56:35 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:56:35 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:56:37 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:56:37 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:56:37 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 12:58:30 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 12:58:30 | INFO     | CowMusic | Bot closed
+2026-06-01 12:59:41 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 12:59:41 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 12:59:41 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 12:59:41 | INFO     | CowMusic | Music cog loaded
+2026-06-01 12:59:41 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 12:59:41 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 12:59:41 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 12:59:41 | INFO     | CowMusic | Info cog loaded
+2026-06-01 12:59:41 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 12:59:41 | INFO     | CowMusic | Restored 1 persistent views
+2026-06-01 12:59:42 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 12:59:42 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 12:59:44 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 12:59:44 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 12:59:44 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 13:00:51 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 13:00:51 | ERROR    | CowMusic | Player message update error: no active connection | {'guild': '721757505650425876'}
+2026-06-01 13:00:52 | INFO     | CowMusic | Bot closed
+2026-06-01 13:06:35 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 13:06:35 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 13:06:35 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 13:06:35 | INFO     | CowMusic | Music cog loaded
+2026-06-01 13:06:35 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 13:06:35 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 13:06:35 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 13:06:35 | INFO     | CowMusic | Info cog loaded
+2026-06-01 13:06:35 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 13:06:35 | INFO     | CowMusic | Restored 1 persistent views
+2026-06-01 13:06:35 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 13:06:35 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 13:06:38 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 13:06:38 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 13:06:38 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 13:07:30 | INFO     | CowMusic | Announcement sent | {'guild': 721757505650425876, 'channel': 1510974951258062879, 'user': 1155482690099888258, 'title': 'hello'}
+2026-06-01 13:14:36 | WARNING  | CowMusic | Gateway disconnected, persisting queue...
+2026-06-01 13:14:37 | INFO     | CowMusic | Gateway session resumed
+2026-06-01 13:14:51 | WARNING  | CowMusic | Gateway disconnected, persisting queue...
+2026-06-01 13:14:51 | INFO     | CowMusic | Gateway session resumed
+2026-06-01 13:15:57 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 13:15:57 | INFO     | CowMusic | Bot closed
+2026-06-01 13:21:26 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 13:21:26 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 13:21:26 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 13:21:26 | INFO     | CowMusic | Music cog loaded
+2026-06-01 13:21:26 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 13:21:26 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 13:21:26 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 13:21:26 | INFO     | CowMusic | Info cog loaded
+2026-06-01 13:21:26 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 13:21:26 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 13:21:26 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 13:21:26 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 13:21:29 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 13:21:29 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 13:21:29 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 13:23:14 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1510974951258062879, 'user': 1155482690099888258, 'text': 'yes', 'image': 'yes', 'ping': 'none'}
+2026-06-01 13:29:57 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1510651334364495883, 'user': 1155482690099888258, 'text': 'yes', 'image': 'yes', 'ping': 'none'}
+2026-06-01 13:31:51 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1510651334364495883, 'user': 1155482690099888258, 'text': 'yes', 'image': 'yes', 'ping': 'none'}
+2026-06-01 13:32:15 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 13:32:15 | INFO     | CowMusic | Bot closed
+2026-06-01 14:22:32 | WARNING  | CowMusic | Gateway disconnected, persisting queue...
+2026-06-01 14:22:33 | INFO     | CowMusic | Gateway session resumed
+2026-06-01 14:49:15 | WARNING  | CowMusic | Gateway disconnected, persisting queue...
+2026-06-01 14:49:16 | INFO     | CowMusic | Gateway session resumed
+2026-06-01 18:48:50 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 18:48:50 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 18:48:50 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 18:48:50 | INFO     | CowMusic | Music cog loaded
+2026-06-01 18:48:50 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 18:48:50 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 18:48:50 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 18:48:50 | INFO     | CowMusic | Info cog loaded
+2026-06-01 18:48:50 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 18:48:50 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 18:48:51 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 18:48:51 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 18:48:53 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 18:48:53 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 18:48:53 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 18:54:27 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 18:54:27 | INFO     | CowMusic | Bot closed
+2026-06-01 18:55:06 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 18:55:06 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 18:55:06 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 18:55:06 | INFO     | CowMusic | Music cog loaded
+2026-06-01 18:55:06 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 18:55:06 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 18:55:06 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 18:55:06 | INFO     | CowMusic | Info cog loaded
+2026-06-01 18:55:06 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 18:55:06 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 18:55:06 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 18:55:06 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 18:55:09 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 18:55:09 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 18:55:09 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 18:56:56 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 18:56:56 | INFO     | CowMusic | Bot closed
+2026-06-01 18:57:00 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 18:57:00 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 18:57:00 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 18:57:00 | INFO     | CowMusic | Music cog loaded
+2026-06-01 18:57:00 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 18:57:00 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 18:57:00 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 18:57:00 | INFO     | CowMusic | Info cog loaded
+2026-06-01 18:57:00 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 18:57:00 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 18:57:00 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 18:57:00 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 18:57:03 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 18:57:03 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 18:57:03 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 19:08:35 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1419317945846464642, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-01 19:09:02 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511067134795710545, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-01 19:09:24 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511067134795710545, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-01 19:10:12 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511067134795710545, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-01 19:13:14 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1419317945846464642, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-01 19:13:35 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1419317945846464642, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-01 21:31:44 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 21:31:44 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 21:31:44 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 21:31:44 | INFO     | CowMusic | Music cog loaded
+2026-06-01 21:31:44 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 21:31:44 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 21:31:44 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 21:31:44 | INFO     | CowMusic | Info cog loaded
+2026-06-01 21:31:44 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 21:31:44 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 21:31:44 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 21:31:44 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 21:31:47 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 21:31:47 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 21:31:47 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 21:32:15 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-01 21:32:15 | INFO     | CowMusic | Bot closed
+2026-06-01 23:54:48 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-01 23:54:48 | INFO     | CowMusic | Database initialized successfully
+2026-06-01 23:54:48 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-01 23:54:48 | INFO     | CowMusic | Music cog loaded
+2026-06-01 23:54:48 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-01 23:54:48 | INFO     | CowMusic | Announce cog loaded
+2026-06-01 23:54:48 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-01 23:54:48 | INFO     | CowMusic | Info cog loaded
+2026-06-01 23:54:48 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-01 23:54:48 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-01 23:54:49 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-01 23:54:49 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-01 23:54:52 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-01 23:54:52 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-01 23:54:52 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-01 23:56:29 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511140687003914341, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-01 23:58:29 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511140687003914341, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-01 23:59:56 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511140687003914341, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-02 00:00:51 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511140687003914341, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-02 00:03:41 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511140687003914341, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-02 00:04:04 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511140687003914341, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-02 00:04:25 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511140687003914341, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-02 00:06:32 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511140687003914341, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-02 00:06:48 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511140687003914341, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-02 00:07:54 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1511140687003914341, 'user': 1155482690099888258, 'text': 'yes', 'media': 'image', 'ping': 'none'}
+2026-06-02 00:35:11 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-02 00:35:11 | INFO     | CowMusic | Bot closed
+2026-06-02 00:35:39 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-02 00:35:39 | INFO     | CowMusic | Database initialized successfully
+2026-06-02 00:35:39 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-02 00:35:39 | INFO     | CowMusic | Music cog loaded
+2026-06-02 00:35:39 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-02 00:35:39 | INFO     | CowMusic | Announce cog loaded
+2026-06-02 00:35:39 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-02 00:35:39 | INFO     | CowMusic | Info cog loaded
+2026-06-02 00:35:39 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-02 00:35:39 | INFO     | CowMusic | Restored 0 persistent views
+2026-06-02 00:35:40 | INFO     | CowMusic | Synced 7 slash commands
+2026-06-02 00:35:40 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-02 00:35:42 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-02 00:35:42 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-02 00:35:42 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-02 00:43:56 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 916674129715933185, 'user': 1155482690099888258, 'text': 'yes', 'media': 'no', 'ping': 'none'}
+2026-06-02 00:46:31 | INFO     | CowMusic | Bot closing, persisting queue...
+2026-06-02 00:46:32 | INFO     | CowMusic | Bot closed
+2026-06-02 00:48:41 | INFO     | CowMusic | Starting CowMusic bot setup...
+2026-06-02 00:48:41 | INFO     | CowMusic | Database initialized successfully
+2026-06-02 00:48:41 | INFO     | CowMusic | Spotify integration initialized successfully
+2026-06-02 00:48:41 | INFO     | CowMusic | Music cog loaded
+2026-06-02 00:48:41 | INFO     | CowMusic | Loaded extension: bot.cogs.music
+2026-06-02 00:48:41 | INFO     | CowMusic | Announce cog loaded
+2026-06-02 00:48:41 | INFO     | CowMusic | Loaded extension: bot.cogs.announce
+2026-06-02 00:48:41 | INFO     | CowMusic | Info cog loaded
+2026-06-02 00:48:41 | INFO     | CowMusic | Loaded extension: bot.cogs.info
+2026-06-02 00:48:41 | INFO     | CowMusic | Restored 1 persistent views
+2026-06-02 00:48:41 | INFO     | CowMusic | Synced 8 slash commands
+2026-06-02 00:48:41 | INFO     | CowMusic | CowMusic bot setup complete
+2026-06-02 00:48:44 | INFO     | CowMusic | Logged in as Deadeye#9794 (ID: 1510732638753783808)
+2026-06-02 00:48:44 | INFO     | CowMusic | Connected to 1 guilds
+2026-06-02 00:48:44 | INFO     | CowMusic | Bot version: 1.0.0
+2026-06-02 00:50:07 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1419313408603455512, 'user': 1155482690099888258, 'text': 'yes', 'media': 'no', 'ping': 'none'}
+2026-06-02 00:51:41 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1419313408603455512, 'user': 1155482690099888258, 'text': 'yes', 'media': 'no', 'ping': 'none'}
+2026-06-02 00:52:56 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1419313408603455512, 'user': 1155482690099888258, 'text': 'yes', 'media': 'no', 'ping': 'none'}
+2026-06-02 00:53:34 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1419313408603455512, 'user': 1155482690099888258, 'text': 'yes', 'media': 'no', 'ping': 'none'}
+2026-06-02 00:54:33 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1419313408603455512, 'user': 1155482690099888258, 'text': 'yes', 'media': 'no', 'ping': 'none'}
+2026-06-02 01:01:01 | INFO     | CowMusic | Announcement posted | {'guild': 721757505650425876, 'channel': 1419316715833262160, 'user': 1155482690099888258, 'text': 'yes', 'media': 'no', 'ping': 'none'}

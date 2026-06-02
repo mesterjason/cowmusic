@@ -1,0 +1,68 @@
+2026-06-01 12:26:42 | WARNING  | Voice disconnected unexpectedly | {'guild': '721757505650425876'}
+2026-06-01 12:26:45 | ERROR    | Reconnection failed: Shard ID None WebSocket closed with 4006 | {'guild': '721757505650425876'}
+2026-06-01 12:26:45 | WARNING  | Voice disconnected unexpectedly | {'guild': '721757505650425876'}
+2026-06-01 12:26:49 | ERROR    | Reconnection failed: Shard ID None WebSocket closed with 4006 | {'guild': '721757505650425876'}
+2026-06-01 12:26:49 | WARNING  | Voice disconnected unexpectedly | {'guild': '721757505650425876'}
+2026-06-01 12:26:53 | ERROR    | Reconnection failed: Shard ID None WebSocket closed with 4006 | {'guild': '721757505650425876'}
+2026-06-01 12:26:53 | WARNING  | Voice disconnected unexpectedly | {'guild': '721757505650425876'}
+2026-06-01 12:26:56 | ERROR    | Reconnection failed: Shard ID None WebSocket closed with 4006 | {'guild': '721757505650425876'}
+2026-06-01 12:26:56 | WARNING  | Voice disconnected unexpectedly | {'guild': '721757505650425876'}
+2026-06-01 12:26:57 | INFO     | Player cleaned up | {'guild': '721757505650425876'}
+2026-06-01 12:28:05 | WARNING  | Voice disconnected unexpectedly | {'guild': '721757505650425876'}
+2026-06-01 12:28:08 | ERROR    | Reconnection attempt 1/3 failed: Shard ID None WebSocket closed with 4006 | {'guild': '721757505650425876'}
+2026-06-01 12:28:09 | WARNING  | Voice disconnected unexpectedly | {'guild': '721757505650425876'}
+2026-06-01 12:28:12 | ERROR    | Reconnection attempt 1/3 failed: Shard ID None WebSocket closed with 4006 | {'guild': '721757505650425876'}
+2026-06-01 12:28:12 | WARNING  | Voice disconnected unexpectedly | {'guild': '721757505650425876'}
+2026-06-01 12:28:16 | ERROR    | Reconnection attempt 1/3 failed: Shard ID None WebSocket closed with 4006 | {'guild': '721757505650425876'}
+2026-06-01 12:28:16 | WARNING  | Voice disconnected unexpectedly | {'guild': '721757505650425876'}
+2026-06-01 12:28:20 | ERROR    | Reconnection attempt 1/3 failed: Shard ID None WebSocket closed with 4006 | {'guild': '721757505650425876'}
+2026-06-01 12:28:20 | INFO     | Player cleaned up | {'guild': '721757505650425876'}
+2026-06-01 12:32:22 | WARNING  | Voice disconnected unexpectedly | {'guild': '721757505650425876'}
+2026-06-01 12:32:26 | ERROR    | Reconnection attempt 1/3 failed: Shard ID None WebSocket closed with 4006 | {'guild': '721757505650425876'}
+2026-06-01 12:35:22 | INFO     | Connecting to voice channel 1419318973144633414... | {'guild': '721757505650425876'}
+2026-06-01 12:35:29 | INFO     | Connecting to voice channel 1419318973144633414... | {'guild': '721757505650425876'}
+2026-06-01 12:36:45 | INFO     | Connecting to voice channel 1419318973144633414... | {'guild': '721757505650425876'}
+2026-06-01 12:36:45 | DEBUG    | Voice state update: before=None, after=1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:36:46 | INFO     | Connected to voice channel 1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:38:23 | INFO     | Connecting to voice channel 1419318973144633414... | {'guild': '721757505650425876'}
+2026-06-01 12:38:23 | DEBUG    | Voice state update: before=None, after=1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:38:24 | INFO     | Connected to voice channel 1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:40:42 | INFO     | Connecting to voice channel 1419318973144633414... | {'guild': '721757505650425876'}
+2026-06-01 12:40:42 | DEBUG    | Voice state update: before=None, after=1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:40:42 | INFO     | Connected to voice channel 1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:40:47 | DEBUG    | Audio URL obtained (first 80 chars): https://rr3---sn-p5h-4x1l.googlevideo.com/videoplayback?expire=1780335647&ei=v28... | {'guild': '721757505650425876'}
+2026-06-01 12:40:47 | DEBUG    | voice_client.is_playing()=True | {'guild': '721757505650425876'}
+2026-06-01 12:44:04 | DEBUG    | Voice state update: before=1419318973144633414, after=None | {'guild': '721757505650425876'}
+2026-06-01 12:44:04 | WARNING  | Voice disconnected unexpectedly | {'guild': '721757505650425876'}
+2026-06-01 12:44:07 | WARNING  | No last channel to reconnect to | {'guild': '721757505650425876'}
+2026-06-01 12:45:15 | INFO     | Connecting to voice channel 1419318973144633414... | {'guild': '721757505650425876'}
+2026-06-01 12:45:15 | DEBUG    | Voice state update: before=None, after=1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:45:16 | INFO     | Connected to voice channel 1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:49:34 | INFO     | Connecting to voice channel 1419318973144633414... | {'guild': '721757505650425876'}
+2026-06-01 12:49:34 | DEBUG    | Voice state update: before=None, after=1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:49:34 | INFO     | Connected to voice channel 1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:52:02 | INFO     | Connecting to voice channel 1419318973144633414... | {'guild': '721757505650425876'}
+2026-06-01 12:52:02 | DEBUG    | Voice state update: before=None, after=1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:52:03 | INFO     | Connected to voice channel 1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:57:03 | INFO     | Connecting to voice channel 1419318973144633414... | {'guild': '721757505650425876'}
+2026-06-01 12:57:03 | DEBUG    | Voice state update: before=None, after=1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:57:03 | DEBUG    | Voice state update: before=None, after=1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:57:04 | INFO     | Connected to voice channel 1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 12:58:30 | DEBUG    | Voice state update: before=1419318973144633414, after=None | {'guild': '721757505650425876'}
+2026-06-01 12:58:30 | WARNING  | Voice disconnected unexpectedly | {'guild': '721757505650425876'}
+2026-06-01 12:58:33 | WARNING  | No last channel to reconnect to | {'guild': '721757505650425876'}
+2026-06-01 13:00:04 | INFO     | Connecting to voice channel 1419318973144633414... | {'guild': '721757505650425876'}
+2026-06-01 13:00:04 | DEBUG    | Voice state update: before=None, after=1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 13:00:04 | DEBUG    | Voice state update: before=None, after=1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 13:00:05 | INFO     | Connected to voice channel 1419318973144633414 | {'guild': '721757505650425876'}
+2026-06-01 13:00:51 | DEBUG    | Voice state update: before=1419318973144633414, after=None | {'guild': '721757505650425876'}
+2026-06-02 00:37:04 | INFO     | Connecting to voice channel 1511060767112167444... | {'guild': '721757505650425876'}
+2026-06-02 00:37:04 | DEBUG    | Voice state update: before=None, after=1511060767112167444 | {'guild': '721757505650425876'}
+2026-06-02 00:37:04 | INFO     | Connected to voice channel 1511060767112167444 | {'guild': '721757505650425876'}
+2026-06-02 00:37:37 | DEBUG    | Voice state update: before=1511060767112167444, after=1511060767112167444 | {'guild': '721757505650425876'}
+2026-06-02 00:37:44 | DEBUG    | Voice state update: before=1511060767112167444, after=1511060767112167444 | {'guild': '721757505650425876'}
+2026-06-02 00:48:44 | INFO     | No members in voice channel, skipping resume | {'guild': '721757505650425876'}
+2026-06-02 01:01:29 | INFO     | Connecting to voice channel 1511060767112167444... | {'guild': '721757505650425876'}
+2026-06-02 01:01:30 | DEBUG    | Voice state update: before=None, after=1511060767112167444 | {'guild': '721757505650425876'}
+2026-06-02 01:01:30 | INFO     | Connected to voice channel 1511060767112167444 | {'guild': '721757505650425876'}
+2026-06-02 01:01:47 | DEBUG    | Voice state update: before=1511060767112167444, after=1511060767112167444 | {'guild': '721757505650425876'}

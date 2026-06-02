@@ -1,0 +1,37 @@
+2026-06-01 12:24:32 | INFO     | Track added to queue: Test | {'guild': '111', 'position': 1}
+2026-06-01 12:36:48 | INFO     | Track added to queue: Drake - Janice STFU | {'guild': '721757505650425876', 'position': 1}
+2026-06-01 12:36:48 | ERROR    | yt-dlp returned no info for URL | {'url': 'https://rr3---sn-p5h-4x1l.googlevideo.com/videoplayback?expire=1780335408&ei=0G4dar2XIYDlxN8P5PHimAU&ip=196.65.183.40&id=o-ACir3Hs75Npoo9qSWpeYa7FXZqkrZ_8nevHvuRYQhk34&itag=251&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=1128&met=1780313808%2C&mh=M9&mm=31%2C29&mn=sn-p5h-4x1l%2Csn-p5h-gc5y&ms=au%2Crdu&mv=m&mvi=3&pl=23&rms=au%2Cau&gcr=ma&initcwndbps=883750&bui=AbKmrwoQO34PcqRYUUfx9fIRyVISdoV35wWmsElXEBOmlTaC_3K_jnSgi8Q9BbRgxXSAp6ze0CgyugRg&spc=96Xrv30NMU7VBlMx9HbGkaPNZYOexlPXRsjxe1JwnR-l55H6ThGvuRz9SQ-KpAyL&vprv=1&svpuc=1&mime=audio%2Fwebm&rqh=1&gir=yes&clen=3892350&dur=236.361&lmt=1778835893874423&mt=1780313377&fvip=4&keepalive=yes&fexp=51565115%2C51565682&c=ANDROID&txp=6308224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cgcr%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AHEqNM4wRAIgJMyPRNn-QWl56Hl4t4jFwPCllzOfG3fPHPAO_oN_2KgCIBc3CG0admgwQmvkyoe_33iQbuAtPdkYEaKM09wHEkWB&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhALvtWOUhvLsGf99L71QcNXJHxWmT0PirufVIEiTtHbSwAiBCPDFI8HZnkCwCgSbHJAjYUgrX1STOrdDI3v2YJ84h4A%3D%3D'}
+2026-06-01 12:38:26 | INFO     | Track added to queue: Drake - Janice STFU | {'guild': '721757505650425876', 'position': 1}
+2026-06-01 12:38:28 | INFO     | Now playing: Drake - Janice STFU | {'guild': '721757505650425876'}
+2026-06-01 12:40:19 | INFO     | Queue restored from database | {'guild': '721757505650425876', 'count': 1}
+2026-06-01 12:40:19 | INFO     | Loop mode set to none | {'guild': '721757505650425876'}
+2026-06-01 12:40:45 | INFO     | Track added to queue: Drake - Janice STFU | {'guild': '721757505650425876', 'position': 2}
+2026-06-01 12:40:47 | INFO     | Now playing: Drake - Janice STFU | {'guild': '721757505650425876'}
+2026-06-01 12:43:44 | INFO     | Queue restored from database | {'guild': '721757505650425876', 'count': 2}
+2026-06-01 12:43:44 | INFO     | Loop mode set to none | {'guild': '721757505650425876'}
+2026-06-01 12:45:19 | INFO     | Track added to queue: Drake - Janice STFU | {'guild': '721757505650425876', 'position': 1}
+2026-06-01 12:45:20 | INFO     | Now playing: Drake - Janice STFU | {'guild': '721757505650425876'}
+2026-06-01 12:49:22 | INFO     | Queue restored from database | {'guild': '721757505650425876', 'count': 1}
+2026-06-01 12:49:22 | INFO     | Loop mode set to none | {'guild': '721757505650425876'}
+2026-06-01 12:49:37 | INFO     | Track added to queue: Drake - Janice STFU | {'guild': '721757505650425876', 'position': 2}
+2026-06-01 12:49:39 | INFO     | Now playing: Drake - Janice STFU | {'guild': '721757505650425876'}
+2026-06-01 12:51:49 | INFO     | Queue restored from database | {'guild': '721757505650425876', 'count': 2}
+2026-06-01 12:51:49 | INFO     | Loop mode set to none | {'guild': '721757505650425876'}
+2026-06-01 12:52:05 | INFO     | Track added to queue: Drake - Janice STFU | {'guild': '721757505650425876', 'position': 3}
+2026-06-01 12:52:07 | INFO     | Now playing: Drake - Janice STFU | {'guild': '721757505650425876'}
+2026-06-01 12:56:02 | INFO     | Queue restored from database | {'guild': '721757505650425876', 'count': 3}
+2026-06-01 12:56:02 | INFO     | Loop mode set to none | {'guild': '721757505650425876'}
+2026-06-01 12:57:06 | INFO     | Track added to queue: Drake - Janice STFU | {'guild': '721757505650425876', 'position': 1}
+2026-06-01 12:57:08 | INFO     | Now playing: Drake - Janice STFU | {'guild': '721757505650425876'}
+2026-06-01 12:59:41 | INFO     | Queue restored from database | {'guild': '721757505650425876', 'count': 1}
+2026-06-01 12:59:41 | INFO     | Loop mode set to none | {'guild': '721757505650425876'}
+2026-06-01 13:00:07 | INFO     | Track added to queue: Drake - Janice STFU | {'guild': '721757505650425876', 'position': 2}
+2026-06-01 13:00:09 | INFO     | Now playing: Drake - Janice STFU | {'guild': '721757505650425876'}
+2026-06-01 13:06:35 | INFO     | Queue restored from database | {'guild': '721757505650425876', 'count': 2}
+2026-06-01 13:06:35 | INFO     | Loop mode set to none | {'guild': '721757505650425876'}
+2026-06-02 00:37:06 | INFO     | Track added to queue: Riding Fences | {'guild': '721757505650425876', 'position': 1}
+2026-06-02 00:37:07 | INFO     | Now playing: Riding Fences | {'guild': '721757505650425876'}
+2026-06-02 00:48:41 | INFO     | Queue restored from database | {'guild': '721757505650425876', 'count': 1}
+2026-06-02 00:48:41 | INFO     | Loop mode set to none | {'guild': '721757505650425876'}
+2026-06-02 01:01:32 | INFO     | Track added to queue: Riding Fences | {'guild': '721757505650425876', 'position': 2}
+2026-06-02 01:01:33 | INFO     | Now playing: Riding Fences | {'guild': '721757505650425876'}
